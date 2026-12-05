@@ -4,9 +4,9 @@
     "url": "https://leaderanswers.com/",
     "icon": "https://leaderanswers.com/favicon-32.png",
     "slug": "website",
-    "status": "up",
+    "status": "down",
     "uptime": "99.50%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "99.87%",
     "uptimeMonth": "99.50%",
     "uptimeYear": "99.50%",
@@ -23,7 +23,8 @@
       "2026-11-23": 3,
       "2026-11-24": 23,
       "2026-11-29": 0,
-      "2026-12-01": 13
+      "2026-12-01": 13,
+      "2026-12-05": 0
     }
   },
   {
