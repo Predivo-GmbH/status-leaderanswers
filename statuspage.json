@@ -1,5 +1,13 @@
 {
   "page_id": "",
   "public_url": "",
-  "components": {}
+  "components": {},
+  "content_checks": {
+    "website": [
+      200
+    ],
+    "signin": [
+      200
+    ]
+  }
 }
