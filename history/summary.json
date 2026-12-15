@@ -4,12 +4,12 @@
     "url": "https://leaderanswers.com/",
     "icon": "https://leaderanswers.com/favicon-32.png",
     "slug": "website",
-    "status": "up",
-    "uptime": "99.54%",
-    "uptimeDay": "98.56%",
+    "status": "down",
+    "uptime": "99.55%",
+    "uptimeDay": "98.55%",
     "uptimeWeek": "99.53%",
     "uptimeMonth": "99.77%",
-    "uptimeYear": "99.54%",
+    "uptimeYear": "99.55%",
     "time": 1126,
     "timeDay": 1568,
     "timeWeek": 1402,
@@ -27,7 +27,8 @@
       "2026-12-05": 3,
       "2026-12-11": 9,
       "2026-12-13": 17,
-      "2026-12-14": 20
+      "2026-12-14": 20,
+      "2026-12-15": 0
     }
   },
   {
