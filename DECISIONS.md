@@ -19,3 +19,8 @@
 - Accepted: a failed reopen or relapse is retried on the next fresh check, not on the same one. post-update.mjs reads master unpinned and keeps summary.json.
 - Whose: technical, settled.
 - Leader Answers: the Statuspage sync is off and statuspage.json maps no component yet (README), so this changes nothing on the public page today. It keeps the code the same as the other status pages, so the fix is already in place on the day the sync is switched on.
+
+## 2026-12-17 - second review of the port: a check read again is quiet unless its action failed (replaces the entry above)
+- Chosen: a check read again opens, reopens, relapses, recovers and recolours nothing; only "still working on it" is posted. When a public action failed, undoAction() marks the record (retry, with the time of the failed attempt), and the next read of the same check is judged in full, timed as that attempt, so a failed reopen stays a reopen. With CHECK_AT set, the services come from the configuration and each verdict from its own history/<slug>.yml; a service with no file yet has had no check.
+- Alternatives: guard only the transitions a review named (each round named new ones); retry nothing on the same check (a failed open would wait minutes for the next check).
+- Whose: technical, settled.
