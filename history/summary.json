@@ -4,17 +4,17 @@
     "url": "https://leaderanswers.com/",
     "icon": "https://leaderanswers.com/favicon-32.png",
     "slug": "website",
-    "status": "down",
-    "uptime": "99.50%",
-    "uptimeDay": "98.25%",
-    "uptimeWeek": "99.14%",
+    "status": "up",
+    "uptime": "99.49%",
+    "uptimeDay": "98.12%",
+    "uptimeWeek": "99.13%",
     "uptimeMonth": "99.70%",
-    "uptimeYear": "99.50%",
-    "time": 1152,
-    "timeDay": 1337,
-    "timeWeek": 1342,
-    "timeMonth": 1229,
-    "timeYear": 1152,
+    "uptimeYear": "99.49%",
+    "time": 1150,
+    "timeDay": 1298,
+    "timeWeek": 1330,
+    "timeMonth": 1226,
+    "timeYear": 1150,
     "dailyMinutesDown": {
       "2026-11-11": 117,
       "2026-11-14": 2,
@@ -30,7 +30,7 @@
       "2026-12-14": 20,
       "2026-12-15": 9,
       "2026-12-16": 6,
-      "2026-12-17": 23
+      "2026-12-17": 25
     }
   },
   {
